@@ -1,0 +1,37 @@
+[project]
+name = "mmm"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "fastapi",
+    "filelock",
+    "fsspec",
+    "jinja2",
+    "matplotlib",
+    "mpmath",
+    "networkx",
+    "numpy",
+    "pillow>=11.3.0",
+    "scikit-learn",
+    "seaborn",
+    "setuptools",
+    "sympy",
+    "uvicorn",
+]
+
+[tool.uv.sources]
+fastapi = { path = "C:/Users/USER/Desktop/Wheels/wheels/fastapi-0.115.13-py3-none-any.whl" }
+filelock = { path = "C:/Users/USER/Desktop/Wheels/wheels/filelock-3.13.1-py3-none-any.whl" }
+fsspec = { path = "C:/Users/USER/Desktop/Wheels/wheels/fsspec-2024.6.1-py3-none-any.whl" }
+jinja2 = { path = "C:/Users/USER/Desktop/Wheels/wheels/Jinja2-3.1.4-py3-none-any.whl" }
+matplotlib = { path = "C:/Users/USER/Desktop/Wheels/wheels/matplotlib-3.10.6-cp313-cp313-win_amd64.whl" }
+mpmath = { path = "C:/Users/USER/Desktop/Wheels/wheels/mpmath-1.3.0-py3-none-any.whl" }
+networkx = { path = "C:/Users/USER/Desktop/Wheels/wheels/networkx-3.3-py3-none-any.whl" }
+numpy = { path = "C:/Users/USER/Desktop/Wheels/wheels/numpy-2.1.2-cp313-cp313-win_amd64.whl" }
+scikit-learn = { path = "C:/Users/USER/Desktop/Wheels/wheels/scikit_learn-1.7.2-cp313-cp313-win_amd64.whl" }
+seaborn = { path = "C:/Users/USER/Desktop/Wheels/wheels/seaborn-0.13.2-py3-none-any.whl" }
+setuptools = { path = "C:/Users/USER/Desktop/Wheels/wheels/setuptools-70.2.0-py3-none-any.whl" }
+sympy = { path = "C:/Users/USER/Desktop/Wheels/wheels/sympy-1.13.3-py3-none-any.whl" }
+uvicorn = { path = "C:/Users/USER/Desktop/Wheels/wheels/uvicorn-0.34.3-py3-none-any.whl" }
